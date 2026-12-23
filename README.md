@@ -1,5 +1,3 @@
-![Pavan Praneeth](banner.png)
-
 # 👋 Hey, I'm Pavan Praneeth!
 
 🎓 **B.Tech CSE Student @ Nitte Meenakshi Institute of Technology**
