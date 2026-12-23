@@ -22,7 +22,12 @@ I'm passionate about programming, technology and software development. Currently
 
 ## 🛠️ Technologies I'm Learning
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,vscode](https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,vscode)" /> \</p>
+![Java](https://img.shields.io/badge/Java-Learning-orange?style=for-the-badge&logo=openjdk)
+![Python](https://img.shields.io/badge/Python-Exploring-blue?style=for-the-badge&logo=python)
+![HTML](https://img.shields.io/badge/HTML-Exploring-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-Exploring-blue?style=for-the-badge&logo=css3)
+![MySQL](https://img.shields.io/badge/MySQL-Learning-blue?style=for-the-badge&logo=mysql)
+![Git](https://img.shields.io/badge/Git-Learning-red?style=for-the-badge&logo=git)
 
 ---
 
@@ -40,24 +45,23 @@ I'm passionate about programming, technology and software development. Currently
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=pavanpraneeth26&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=pavanpraneeth26\&show_icons=true\&theme=tokyonight)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pavanpraneeth26&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=pavanpraneeth26\&layout=compact\&theme=tokyonight)" height="165" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pavanpraneeth26&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavanpraneeth26&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🔥 GitHub Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=pavanpraneeth26&theme=tokyonight](https://streak-stats.demolab.com?user=pavanpraneeth26\&theme=tokyonight)" /> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=pavanpraneeth26&theme=tokyonight)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://github.com/pavanpraneeth26](https://github.com/pavanpraneeth26)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavanpraneeth26)
 
-📧 **Email:** [pavanpraneeth26@gmail.com](mailto\:pavanpraneeth26@gmail.com)
+📧 **Email:** pavanpraneeth26@gmail.com
 
 ---
 
