@@ -1,70 +1,105 @@
-# 👋 Hi, I'm Pavan Praneeth
+# 👋 Hey, I'm Pavan Praneeth!
 
 ### 💻 Aspiring Software Developer | B.Tech CSE Student
 
-🎓 Computer Science and Engineering student at **Nitte Meenakshi Institute of Technology, Bengaluru**.
+🎓 Computer Science & Engineering Student at **Nitte Meenakshi Institute of Technology, Bengaluru**
 
-I'm passionate about programming, technology and software development. Currently, I'm building my foundation in Java and exploring the world of computer science.
+I am passionate about programming, technology and building software solutions. Currently, I am strengthening my Java programming skills and exploring the world of software development.
 
 ---
 
-## 🚀 About Me
+## 🧑‍💻 About Me
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering.
 - 🏫 Nitte Meenakshi Institute of Technology, Bengaluru.
-- ☕ Currently learning Java Programming.
-- 🧠 Interested in Data Structures and Algorithms.
-- 💻 Exploring Software Development and Backend Technologies.
-- 🎯 Aspiring to become a Software Developer.
-- 🌱 Always eager to learn and build new things.
+- ☕ Currently learning: Java Programming.
+- 🧠 Interested in: Data Structures and Algorithms.
+- 🚀 Career goal: Software Developer.
+- 🌱 Exploring: Backend Development and Database Technologies.
+- 🤝 Open to: Learning opportunities, collaborations and internships.
+- 📧 Reach me: [**pavanpraneeth26@gmail.com**](mailto\:pavanpraneeth26@gmail.com)
 
 ---
 
-## 🛠️ Technologies I'm Learning
+## 🌐 Connect With Me
 
-![Java](https://img.shields.io/badge/Java-Learning-orange?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-Exploring-blue?style=for-the-badge&logo=python)
-![HTML](https://img.shields.io/badge/HTML-Exploring-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-Exploring-blue?style=for-the-badge&logo=css3)
-![MySQL](https://img.shields.io/badge/MySQL-Learning-blue?style=for-the-badge&logo=mysql)
-![Git](https://img.shields.io/badge/Git-Learning-red?style=for-the-badge&logo=git)
+\<p>
+\<a href="[https://github.com/pavanpraneeth26](https://github.com/pavanpraneeth26)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:pavanpraneeth26\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+\</p>
 
 ---
 
-## 📚 Current Learning Goals
+## 💻 Tech Stack
+
+### ☕ Currently Learning
+
+
+
+### 📚 Exploring Next
+
+
+
+
+\
+
+
+---
+
+## 🎯 Current Learning Goals
 
 - Java Programming Fundamentals
 - Object-Oriented Programming (OOP)
 - Data Structures and Algorithms (DSA)
+- Problem Solving
 - Database Management Systems
 - SQL and MySQL
-- Web Development
-- Problem Solving
+- Software Development
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pavanpraneeth26&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavanpraneeth26&layout=compact&theme=tokyonight)
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=pavanpraneeth26&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=pavanpraneeth26\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180"/> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pavanpraneeth26&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pavanpraneeth26\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/> \</p>
 
 ---
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=pavanpraneeth26&theme=tokyonight)
+\<p align="center">
+\<img src="[https://streak-stats.demolab.com?user=pavanpraneeth26&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=pavanpraneeth26\&theme=tokyonight\&hide_border=true)"/>
+\</p>
 
 ---
 
-## 🤝 Connect With Me
+## 🏆 GitHub Trophies
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavanpraneeth26)
-
-📧 **Email:** pavanpraneeth26@gmail.com
+\<p align="center"> \<img src="[https://github-profile-trophy.vercel.app/?username=pavanpraneeth26&theme=tokyonight&no-frame=true&margin-w=10](https://github-profile-trophy.vercel.app/?username=pavanpraneeth26\&theme=tokyonight\&no-frame=true\&margin-w=10)"/> \</p>
 
 ---
 
-### 💡 "Learning every day, coding every day, growing every day."
+## 📈 Contribution Activity
 
-⭐ Thanks for visiting my GitHub profile!
+\<p align="center">
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=pavanpraneeth26&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=pavanpraneeth26\&theme=tokyo-night\&hide_border=true)"/>
+\</p>
+
+---
+
+## 💬 Developer Quote
+
+> "The journey of a thousand miles begins with a single step."
+
+---
+
+\<p align="center"> \<img src="[https://komarev.com/ghpvc/?username=pavanpraneeth26&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=pavanpraneeth26\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)"/> \</p>
+
+\<h3 align="center">✨ Learning • Building • Improving ✨\</h3>
+
+\<p align="center">
+⭐ Thanks for visiting my profile! Let's connect and grow together.
+\</p>
